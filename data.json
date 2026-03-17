@@ -1,0 +1,17 @@
+{
+  "ateliers": [
+    "le samedi 17 mai 2025",
+    "le samedi 14 juin 2025"
+  ],
+  "partenaires": [
+    { "nom": "Centre Hospitalier de Grand Fougeray", "ville": "Grand Fougeray (35)", "logo": "chgrandfougeray.png" },
+    { "nom": "Résidence de la Vallée du Don", "ville": "Guémené-Penfao (44)", "logo": "residencevalléedon.jpg" },
+    { "nom": "Défi santé nutrition", "ville": "Brest (29)", "logo": "défisantébrest.png" },
+    { "nom": "Communauté de Communes de Nozay", "ville": "Nozay (44)", "logo": "comcomNozay.png" },
+    { "nom": "Cémavie Fondation", "ville": "Nozay (44)", "logo": "cémavie.png" },
+    { "nom": "Maison de la Nutrition, du Diabète et du Risque Vasculaire", "ville": "Rennes (35)", "logo": "maisonnutrition.jpg" },
+    { "nom": "Résidence Le Val d'Émilie", "ville": "Derval (44)", "logo": "valémilie.jpg" },
+    { "nom": "Ville de Redon – EHPAD les Charmilles", "ville": "Redon (35)", "logo": "ehpadchamille.png" },
+    { "nom": "Foyer de Vie Jacques Michelez", "ville": "Saint Sulpice des Landes (35)", "logo": "saintsulpice.jpg" }
+  ]
+}
